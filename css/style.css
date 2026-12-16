@@ -591,6 +591,42 @@ h2 {
     font-size: 15px
 }
 
+/* Certification / equipment badges */
+.eq.certs div {
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--blue);
+    border-radius: 12px;
+    background: var(--card);
+    padding: 28px 20px;
+    text-align: center
+}
+
+.eq.certs div.g {
+    border-top-color: var(--grn)
+}
+
+.eq .badge {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: var(--alt);
+    border: 2px solid var(--blue);
+    color: var(--navy)
+}
+
+.eq .g .badge {
+    border-color: var(--grn);
+    color: #4a8a1f
+}
+
+.eq .badge svg {
+    width: 46px;
+    height: 46px
+}
+
 details {
     border-bottom: 1px solid var(--line);
     padding: 22px 0

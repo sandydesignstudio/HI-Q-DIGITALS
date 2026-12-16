@@ -14,11 +14,11 @@ var I = {
 var M = {
     "home": [
         "Digital Signage & Print Solutions Chennai | Hi-Q Digitals",
-        "Chennai's complete visual communication partner. Samsung & Panasonic authorised digital displays, interactive kiosks, LED videowalls, UV and eco solvent printing. 20+ years, one vendor, every format."
+        "Chennai's complete visual communication partner. Samsung authorised digital displays, interactive kiosks, LED videowalls, UV and eco solvent printing. 20+ years, one vendor, every format."
     ],
     "digital": [
-        "Samsung & Panasonic Digital Signage, Kiosks & Videowalls | Hi-Q Digitals Chennai",
-        "Samsung and Panasonic commercial displays, interactive kiosks, LED videowalls, and cloud CMS software. Authorised partner, Chennai. 3-year warranty."
+        "Samsung Digital Signage, Kiosks & Videowalls | Hi-Q Digitals Chennai",
+        "Samsung commercial displays, interactive kiosks, LED videowalls, and cloud CMS software. Authorised partner, Chennai. 3-year warranty."
     ],
     "print": [
         "UV Printing, Eco Solvent & Acrylic Signage Chennai | Hi-Q Digitals",
