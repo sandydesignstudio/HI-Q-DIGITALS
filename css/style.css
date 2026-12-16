@@ -1278,3 +1278,276 @@ nav a.on:after {
     width: 26px;
     border-radius: 10px;
 }
+
+/* ---------- Top bar: offer / Google review / brochure / profile ---------- */
+.topbar {
+    background: #fff;
+    border-bottom: 1px solid var(--line)
+}
+
+.tb {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 74px
+}
+
+.tb-note {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--mut)
+}
+
+.tb-items {
+    display: flex;
+    align-items: center;
+    gap: 26px
+}
+
+.tb-items a {
+    transition: transform .2s ease
+}
+
+.tb-items a:hover {
+    transform: translateY(-2px)
+}
+
+/* Special offer starburst */
+.burst {
+    display: grid;
+    place-items: center;
+    align-content: center;
+    width: 66px;
+    height: 66px;
+    background: var(--orange);
+    color: #fff;
+    clip-path: polygon(50% 0, 61% 14%, 79% 7%, 80% 25%, 98% 28%, 88% 44%, 100% 58%, 83% 66%, 86% 84%, 68% 82%, 58% 98%, 46% 85%, 29% 96%, 25% 78%, 7% 76%, 14% 60%, 0 47%, 15% 36%, 9% 18%, 27% 19%, 33% 2%);
+    font: italic 800 16px/1 Georgia, serif;
+    text-align: center;
+    animation: tbPulse 2.4s ease-in-out infinite
+}
+
+.burst small {
+    display: block;
+    font: 700 9px/1 Manrope, sans-serif;
+    font-style: normal;
+    color: #ffe14d;
+    letter-spacing: .04em;
+    margin-bottom: 2px
+}
+
+@keyframes tbPulse {
+
+    0%,
+    100% {
+        transform: rotate(-6deg) scale(1)
+    }
+
+    50% {
+        transform: rotate(4deg) scale(1.06)
+    }
+}
+
+/* Google review */
+.tb-google {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1
+}
+
+.tb-google small {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 2px
+}
+
+.gw {
+    font: 500 26px/1 Manrope, Arial, sans-serif;
+    letter-spacing: -.02em
+}
+
+.gw i {
+    font-style: normal
+}
+
+.stars {
+    color: #fbbc05;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 2px
+}
+
+/* Brochure / profile pills */
+.tb-pill {
+    display: flex;
+    align-items: stretch;
+    height: 42px;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(6, 26, 82, .18)
+}
+
+.tb-pill .tb-lbl {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 14px;
+    font-size: 12px;
+    line-height: 1.15
+}
+
+.tb-pill .tb-lbl b {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .03em
+}
+
+.tb-pill .tb-ico {
+    display: grid;
+    place-items: center;
+    width: 40px
+}
+
+.tb-pill svg {
+    width: 22px;
+    height: 22px
+}
+
+.tb-brochure {
+    background: #3d4450
+}
+
+.tb-brochure .tag-pdf {
+    display: grid;
+    place-items: center;
+    padding: 0 9px;
+    background: var(--orange);
+    font-weight: 800;
+    font-size: 14px
+}
+
+.tb-brochure .tb-ico {
+    background: var(--blue)
+}
+
+.tb-profile {
+    background: var(--navy)
+}
+
+.tb-profile .tb-arrow {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    background: var(--orange)
+}
+
+.tb-profile .tb-arrow svg {
+    width: 18px;
+    height: 18px
+}
+
+.tb-profile .tb-lbl b {
+    text-transform: none;
+    font-size: 14px
+}
+
+.tb-profile .tb-ico {
+    border-left: 1px solid rgba(255, 255, 255, .2)
+}
+
+/* keep the mobile menu dropdown under the nav row, not the top bar */
+.nav {
+    position: relative
+}
+
+@media(max-width:960px) {
+    nav {
+        top: 76px
+    }
+
+    .tb-note {
+        display: none
+    }
+
+    .tb {
+        justify-content: center;
+        min-height: 56px
+    }
+
+    .tb-items {
+        gap: 16px
+    }
+}
+
+@media(max-width:600px) {
+    .tb.w {
+        padding: 0 12px
+    }
+
+    .tb-items {
+        gap: 10px;
+        width: 100%;
+        justify-content: space-between
+    }
+
+    .burst {
+        width: 48px;
+        height: 48px;
+        font-size: 13px
+    }
+
+    .burst small {
+        font-size: 7px
+    }
+
+    .gw {
+        font-size: 18px
+    }
+
+    .tb-google small {
+        font-size: 9px
+    }
+
+    .stars {
+        font-size: 10px;
+        letter-spacing: 1px
+    }
+
+    .tb-pill {
+        height: 36px
+    }
+
+    .tb-pill .tb-lbl {
+        padding: 0 8px;
+        font-size: 10px
+    }
+
+    .tb-pill .tb-lbl b {
+        font-size: 10px
+    }
+
+    .tb-profile .tb-lbl b {
+        font-size: 11px
+    }
+
+    .tb-pill .tb-ico,
+    .tb-brochure .tag-pdf {
+        display: none
+    }
+
+    .tb-profile .tb-arrow {
+        width: 24px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .burst {
+        animation: none
+    }
+}
